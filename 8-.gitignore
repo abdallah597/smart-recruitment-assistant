@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.DS_Store
+# dataset and trained model are not committed
+aug_train.csv
+recruitment_model.pkl
